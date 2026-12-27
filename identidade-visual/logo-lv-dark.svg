@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#0A0A0A"/>
+  <rect x="24" y="24" width="464" height="464" fill="none" stroke="#1F1F23" stroke-width="2"/>
+  <!-- Precision L -->
+  <path d="M96 154 L152 154 L152 310 L236 310 L236 358 L96 358 Z" fill="#F5F5F7"/>
+  <!-- Precision V -->
+  <path d="M236 154 L298 154 L334 282 L370 154 L428 154 L362 358 L306 358 Z" fill="#F5F5F7"/>
+  <!-- Crimson accent square -->
+  <rect x="384" y="318" width="40" height="40" fill="#E10600"/>
+</svg>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luiz Victor Studio — Criação de Sites, Landing Pages e Sistemas Web</title>
+  <meta name="description" content="Desenvolvimento de landing pages de alta conversão, sites institucionais sob medida e sistemas web rápidos. Atendimento direto em São Paulo e em todo o Brasil.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="brand" aria-label="Luiz Victor Studio — Início">
+        <span class="brand__mark" aria-hidden="true">LV</span>
+        <span class="brand__name">LUIZ VICTOR STUDIO<span class="brand__dot">.</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#processo" class="nav__link">Processo</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <a
+          href="https://wa.me/5511954067339?text=Ol%C3%A1%20Luiz!%20Vi%20o%20portf%C3%B3lio%20da%20Luiz%20Victor%20Studio%20e%20gostaria%20de%20um%20or%C3%A7amento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary btn--sm"
+        >
+          Orçamento no WhatsApp
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">SÃO PAULO, SP — ATENDIMENTO REMOTO EM TODO O BRASIL</p>
+        <h1 class="hero__title">
+          Sites e landing pages feitos para converter<span class="accent">.</span> Sem cara de template<span class="accent">.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Projeto e desenvolvo páginas sob medida com código limpo, carregamento rápido e hierarquia visual clara — pensadas para transformar visitantes em contatos reais no WhatsApp.
+        </p>
+
+        <div class="hero__cta">
+          <a
+            href="https://wa.me/5511954067339?text=Ol%C3%A1%20Luiz!%20Quero%20conversar%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20um%20site%20para%20o%20meu%20neg%C3%B3cio."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--primary"
+          >
+            Solicitar orçamento no WhatsApp
+          </a>
+          <a href="#projetos" class="btn btn--ghost">Ver projetos selecionados</a>
+        </div>
+
+        <div class="specs">
+          <div class="spec">
+            <span class="spec__label">PRAZO MÉDIO</span>
+            <strong class="spec__value">3 a 7 dias úteis</strong>
+          </div>
+          <div class="spec">
+            <span class="spec__label">TECNOLOGIA</span>
+            <strong class="spec__value">Código próprio &amp; leve</strong>
+          </div>
+          <div class="spec">
+            <span class="spec__label">EXPERIÊNCIA</span>
+            <strong class="spec__value">100% responsivo (Mobile)</strong>
+          </div>
+          <div class="spec">
+            <span class="spec__label">ATENDIMENTO</span>
+            <strong class="spec__value">Direto com quem desenvolve</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">PORTFÓLIO SELECIONADO</p>
+            <h2 class="section__title">Projetos reais em produção e demonstração.</h2>
+          </div>
+          <p class="section__desc">
+            Clique nas abas de cada projeto para alternar as telas ou clique na imagem para ampliar.
+          </p>
+        </div>
+
+        <div class="projects">
+          <!-- Projeto 01 -->
+          <article class="project" data-project>
+            <div class="project__media">
+              <button class="project__frame" type="button" data-lightbox-trigger aria-label="Ampliar tela do projeto Ideia Glass">
+                <img src="img/ideia-glass-home.png" alt="Ideia Glass Redesign — Página Inicial" data-main-img loading="eager">
+              </button>
+              <div class="project__thumbs" role="tablist" aria-label="Telas do projeto Ideia Glass">
+                <button type="button" class="thumb is-active" data-src="img/ideia-glass-home.png" data-alt="Ideia Glass Redesign — Página Inicial">Home</button>
+                <button type="button" class="thumb" data-src="img/ideia-glass-catalogo.png" data-alt="Ideia Glass Redesign — Catálogo Técnico">Catálogo</button>
+                <button type="button" class="thumb" data-src="img/ideia-glass-simulador.png" data-alt="Ideia Glass Redesign — Simulador Interativo">Simulador</button>
+              </div>
+            </div>
+
+            <div class="project__info">
+              <div class="project__meta">
+                <span>01 / SITE INSTITUCIONAL</span>
+                <span>HTML5 · CSS3 · JAVASCRIPT</span>
+              </div>
+              <h3 class="project__title">Ideia Glass — Redesign &amp; Simulador</h3>
+              <p class="project__desc">
+                Reestruturação completa de site institucional multipáginas para fabricante de ferragens e boxes de vidro. Inclui catálogo técnico com filtros, simulador interativo de especificações e fluxo direto para solicitação de orçamento.
+              </p>
+              <ul class="project__highlights">
+                <li>Hierarquia visual de alto contraste orientada à conversão</li>
+                <li>Seletor interativo de acabamentos metálicos em tempo real</li>
+                <li>Performance otimizada sem dependência de frameworks pesados</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://luizvictoralmeida.github.io/IdeiaGlassRedesign/" target="_blank" rel="noopener noreferrer" class="link-arrow">
+                  Abrir projeto ao vivo <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 02 -->
+          <article class="project project--reverse" data-project>
+            <div class="project__media">
+              <button class="project__frame" type="button" data-lightbox-trigger aria-label="Ampliar tela do projeto MindSide">
+                <img src="img/mindside-home.png" alt="MindSide — Landing Page" data-main-img loading="lazy">
+              </button>
+              <div class="project__thumbs" role="tablist" aria-label="Telas do projeto MindSide">
+                <button type="button" class="thumb is-active" data-src="img/mindside-home.png" data-alt="MindSide — Landing Page">Landing Page</button>
+                <button type="button" class="thumb" data-src="img/mindside-ia.png" data-alt="MindSide — Painel do Assistente de IA">Assistente IA</button>
+              </div>
+            </div>
+
+            <div class="project__info">
+              <div class="project__meta">
+                <span>02 / APLICAÇÃO WEB &amp; IA</span>
+                <span>PYTHON · FASTAPI · GEMINI API</span>
+              </div>
+              <h3 class="project__title">MindSide — Assistente de Rotina com IA</h3>
+              <p class="project__desc">
+                Aplicação web de organização pessoal onde o usuário descreve sua rotina em linguagem natural e a IA estrutura tarefas, detecta conflitos de horário e aguarda aprovação antes de salvar na agenda.
+              </p>
+              <ul class="project__highlights">
+                <li>Landing page de apresentação com prévia interativa do produto</li>
+                <li>Painel completo de tarefas, metas, agenda semanal e histórico</li>
+                <li>Back-end em Python/FastAPI integrado à API do Google Gemini</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://github.com/LuizVictorAlmeida" target="_blank" rel="noopener noreferrer" class="link-arrow">
+                  Ver código no GitHub <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 03 -->
+          <article class="project" data-project>
+            <div class="project__media">
+              <button class="project__frame" type="button" data-lightbox-trigger aria-label="Ampliar tela do projeto Cantinas Carvalho">
+                <img src="img/cantina-cliente.png" alt="Cantinas Carvalho — Autoatendimento Cliente" data-main-img loading="lazy">
+              </button>
+              <div class="project__thumbs" role="tablist" aria-label="Telas do projeto Cantinas Carvalho">
+                <button type="button" class="thumb is-active" data-src="img/cantina-cliente.png" data-alt="Cantinas Carvalho — Autoatendimento Cliente">Autoatendimento</button>
+                <button type="button" class="thumb" data-src="img/cantina-pdv.png" data-alt="Cantinas Carvalho — Balcão e Frente de Caixa PDV">Balcão / PDV</button>
+              </div>
+            </div>
+
+            <div class="project__info">
+              <div class="project__meta">
+                <span>03 / SISTEMA FULL-STACK</span>
+                <span>NODE.JS · REST API · SQL</span>
+              </div>
+              <h3 class="project__title">Cantinas Carvalho — Gestão, PDV &amp; Pedidos</h3>
+              <p class="project__desc">
+                Sistema web completo para operação de lanchonete/cantina, unindo tela de autoatendimento para clientes, frente de caixa (PDV) com controle de fiado, ficha técnica de insumos e painel de cozinha (KDS).
+              </p>
+              <ul class="project__highlights">
+                <li>Interface rápida pensada para operação real no balcão</li>
+                <li>Controle automático de disponibilidade baseado em estoque</li>
+                <li>API REST em Node.js com suporte a MySQL e fallback SQLite</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://github.com/LuizVictorAlmeida" target="_blank" rel="noopener noreferrer" class="link-arrow">
+                  Ver código no GitHub <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section section--alt" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">SERVIÇOS</p>
+            <h2 class="section__title">Escopo claro, sem letras miúdas.</h2>
+          </div>
+          <p class="section__desc">
+            Você recebe o código limpo, responsivo e pronto para receber tráfego do Google, Instagram ou indicações.
+          </p>
+        </div>
+
+        <div class="services">
+          <div class="service service--featured">
+            <span class="service__num">01</span>
+            <h3 class="service__title">Landing Page de Conversão</h3>
+            <p class="service__desc">
+              Página única focada em vender um serviço específico ou captar clientes vindos de anúncios (Google Ads e Instagram).
+            </p>
+            <ul class="service__list">
+              <li>Design sob medida para sua marca</li>
+              <li>Copy estruturada e CTAs estratégicos</li>
+              <li>Botão direto para WhatsApp e formulário</li>
+              <li>Carregamento rápido e SEO básico</li>
+            </ul>
+            <p class="service__timing">Entrega em 3 a 5 dias úteis</p>
+          </div>
+
+          <div class="service">
+            <span class="service__num">02</span>
+            <h3 class="service__title">Site Institucional</h3>
+            <p class="service__desc">
+              Presença digital completa para empresas, clínicas, escritórios e prestadores que precisam passar autoridade.
+            </p>
+            <ul class="service__list">
+              <li>Estrutura multipáginas (Início, Serviços, Sobre, Contato)</li>
+              <li>Catálogo de serviços ou produtos organizado</li>
+              <li>100% adaptado para celular, tablet e desktop</li>
+              <li>Suporte na publicação com seu domínio</li>
+            </ul>
+            <p class="service__timing">Entrega em 5 a 7 dias úteis</p>
+          </div>
+
+          <div class="service">
+            <span class="service__num">03</span>
+            <h3 class="service__title">Redesign &amp; Sistemas Web</h3>
+            <p class="service__desc">
+              Modernização de sites antigos e lentos ou desenvolvimento de painéis e ferramentas web personalizadas.
+            </p>
+            <ul class="service__list">
+              <li>Reconstrução visual e melhoria de velocidade</li>
+              <li>Interfaces web com integrações de APIs</li>
+              <li>Sistemas sob medida (Node.js / Python / SQL)</li>
+              <li>Código limpo e fácil de manter</li>
+            </ul>
+            <p class="service__timing">Prazo sob escopo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">COMO FUNCIONA</p>
+            <h2 class="section__title">Do briefing ao site no ar em 4 etapas.</h2>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Briefing direto</h3>
+            <p class="step__desc">Alinhamos em 15 minutos o objetivo do site, seu público, diferenciais e referências visuais.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Estrutura e Visual</h3>
+            <p class="step__desc">Organizo a hierarquia das seções, os textos comerciais e a identidade visual antes de finalizar.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Desenvolvimento</h3>
+            <p class="step__desc">Construo a página em código limpo, testada em celular e computador, com carregamento rápido.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">04</span>
+            <h3 class="step__title">Revisão e Publicação</h3>
+            <p class="step__desc">Você revisa no link de prévia, fazemos os ajustes finais e colocamos o site no ar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section--cta" id="contato">
+      <div class="container cta-box">
+        <div>
+          <p class="eyebrow">VAMOS TIRAR SEU PROJETO DO PAPEL</p>
+          <h2 class="cta-box__title">Precisa de um site profissional que realmente gere contatos?</h2>
+          <p class="cta-box__desc">
+            Me mande uma mensagem no WhatsApp contando brevemente o que você precisa. Respondo com uma proposta clara de escopo, prazo e valor — sem compromisso.
+          </p>
+        </div>
+        <div class="cta-box__actions">
+          <a
+            href="https://wa.me/5511954067339?text=Ol%C3%A1%20Luiz!%20Vim%20pelo%20site%20do%20Luiz%20Victor%20Studio%20e%20quero%20fazer%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--primary btn--lg"
+          >
+            Chamar no WhatsApp
+          </a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/luiz-victor-almeida" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span>/</span>
+            <a href="https://github.com/LuizVictorAlmeida" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">LUIZ VICTOR STUDIO<span class="accent">.</span></span>
+      <span class="footer__copy">&copy; 2026 Luiz Victor Almeida &mdash; São Paulo, Brasil.</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar imagem">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
