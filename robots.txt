@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizvictoralmeida.github.io/luiz-victor-studio/sitemap.xml
