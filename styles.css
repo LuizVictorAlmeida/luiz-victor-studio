@@ -49,6 +49,7 @@ main {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -166,7 +167,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 18px;
 }
 
 .brand {
@@ -177,6 +178,8 @@ button {
   font-weight: 800;
   letter-spacing: 0.03em;
   font-size: 0.96rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand__mark {
@@ -717,6 +720,7 @@ button {
 
 .hero-float img {
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   object-position: top;
